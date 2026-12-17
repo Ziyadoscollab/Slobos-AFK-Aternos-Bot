@@ -3,12 +3,12 @@
   "bot-account": {
     "username": "Adolf",
     "password": "",
-    "type": "offline"
+    "type": "online"
   },
   "server": {
     "ip": "1234-DGpM.aternos.me",
     "port": 42839,
-    "version": "1.21.11",
+    "version": "",
     "try-creative": false
   },
   "position": {
