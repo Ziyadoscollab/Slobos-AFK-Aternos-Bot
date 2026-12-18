@@ -1,12 +1,12 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "Adolf",
+    "username": "Bot",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "1234-DGpM.aternos.me",
+    "ip": "ZiyadosSteam.aternos.me",
     "port": 42839,
     "version": "",
     "try-creative": false
